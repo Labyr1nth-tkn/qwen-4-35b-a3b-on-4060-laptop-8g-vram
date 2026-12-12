@@ -1,0 +1,16 @@
+# 日志与本地产物
+*.log
+*.tmp
+*.bak
+*.bak-*
+.DS_Store
+Thumbs.db
+
+# 环境
+.venv/
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+.idea/
